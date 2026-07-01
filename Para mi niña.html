@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Para mi niña ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;color:#f6f1e8;background:#050914;overflow:hidden}
+#sky{position:fixed;inset:0;background:
+radial-gradient(circle at 20% 20%,#fff 1px,transparent 2px),
+radial-gradient(circle at 70% 30%,#fff 1px,transparent 2px),
+radial-gradient(circle at 40% 80%,#fff 1px,transparent 2px),
+linear-gradient(#0b1832,#04060d);background-size:180px 180px;animation:move 30s linear infinite}
+@keyframes move{to{background-position:180px 180px}}
+.moon{position:fixed;right:30px;top:30px;width:90px;height:90px;border-radius:50%;
+background:#fff7d6;box-shadow:0 0 25px #fff7d6,0 0 70px rgba(255,255,220,.5)}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+button{padding:14px 28px;border:none;border-radius:30px;background:#ff6fa3;color:#fff;font-size:18px}
+#letter{display:none;position:absolute;inset:0;overflow:auto;padding:30px;background:rgba(0,0,0,.55)}
+.card{max-width:720px;margin:20px auto;background:#fffdf8;color:#333;padding:35px;border-radius:18px;line-height:1.9;box-shadow:0 15px 35px rgba(0,0,0,.35)}
+h2{color:#d84b82;text-align:center}
+</style></head><body>
+<div id="sky"></div><div class="moon"></div>
+<div class="center" id="intro">
+<h1>Para mi niña ❤️</h1>
+<button onclick="openLetter()">💌 Abrir carta</button>
+</div>
+<audio id="music"><source src="mykindofwoman.mp3" type="audio/mpeg"></audio>
+<div id="letter"><div class="card">
+<h2>Hola Andreita</h2>
+
+<p>Desde que terminamos, pues no terminamos de la mejor manera y por eso quise hacerte esto. Aunque sé que no es mucho, lo hago con mucho amor y cariño para ti porque en verdad me siento muy arrepentido.</p>
+
+<p>Quiero que sepas que yo te amo muchísimo y eso nunca cambió. Puede que haya intentado conocer más personas, pero gracias a eso me he dado cuenta de lo especial que eres para mí. Aún lo eres y siempre lo serás, mi bonita. Prometí que no te dejaría sola y, aunque ya no sea así, trato de hacerlo por lo menos de lejos, porque me importas muchísimo.</p>
+
+<p>Para mí nunca fuiste una segunda opción. Eres lo único que quiero en este mundo y quisiera poder estar contigo más tiempo, pero supongo que no estamos destinados. Si yo pudiera escoger, te escogería a ti para pasar el resto de mi vida; sería la mejor decisión que podría tomar.</p>
+
+<p>Si en verdad fuera por mí, estaría contigo hasta el último de mis días. Contigo todo sería lo más hermoso para mí. Pero tranquila, solo quiero que no nos tengamos ningún rencor. No me gusta estar así y peor si es contigo.</p>
+
+<p>Siempre estaré dispuesto a hacer lo que sea por ti. Mi corazón ya es tuyo y solo tuyo. Jamás había conocido a una persona como tú. Eres muy linda y probablemente la persona más hermosa que he visto en toda mi vida.</p>
+
+<p>Para mí no existe nadie más ante mis ojos y no puedo evitar sentirlo así. Todo lo que hago, al menos intento hacerlo con una buena razón y esperando que te guste.</p>
+
+<p>Perdón si esto te molesta, discúlpame. Solo quería que lo supieras. Nada de esto lo hago con maldad y jamás lo haría si se trata de ti. Solo quiero que estés bien, aun cuando ya no estemos juntos.</p>
+
+<p>Te llevo en mi corazón y siempre serás mi amor. Espero que puedas ser muy feliz; yo siempre lo seré mientras tú lo seas. Sé que llegarás muy lejos y podrás conocer a alguien que te trate bien. Yo no lo pude hacer y ojalá hubiera sido diferente. Perdóname, porque muchas veces pensé solo en mí.</p>
+
+<p>Gracias por todo lo bonito que vivimos, amor. Siempre lo llevaré conmigo y en mis recuerdos. Estaré para ti si algún día me necesitas. &lt;3</p>
+
+<p style="text-align:right"><b>Con todo mi cariño,<br>Halid 💗</b></p>
+
+</div></div>
+<script>
+function openLetter(){
+intro.style.display='none';
+letter.style.display='block';
+document.body.style.overflow='auto';
+music.play().catch(()=>{});
+}
+</script></body></html>
